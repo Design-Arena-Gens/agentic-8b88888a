@@ -113,6 +113,7 @@ dist/
 # Gatsby files
 .cache/
 public/
+public/video/*.mp4
 .gatsby-cache/
 
 # Storybook build outputs
@@ -189,13 +190,11 @@ _site/
 .jekyll-metadata
 
 # Hugo
-/public/
 /resources/_gen/
 /assets/jsconfig.json
 hugo_stats.json
 
 # Hexo
-public/
 .deploy*/
 
 # VuePress
